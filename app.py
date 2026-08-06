@@ -11,7 +11,7 @@ model = load("house_price_model.pkl")
 
 @app.route("/")
 def home():
-    return "🏠 ML Backend API is running!"
+    return " ML Backend API is running!"
 
 @app.route("/predict", methods=["POST"])
 def predict():
